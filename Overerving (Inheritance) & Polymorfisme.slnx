@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Bestanden/Bestanden.csproj" Id="44f1541c-37b6-44c9-949e-2630a2bed214" />
+  <Project Path="BetaalMethode/BetaalMethode.csproj" />
+  <Project Path="Bibliotheek Systeem/Bibliotheek Systeem.csproj" Id="c81430d0-2a31-4b33-81bb-cb44a52cd989" />
+  <Project Path="DataBase/DataBase.csproj" Id="ac46b2a0-30ac-434a-8d16-d624f212b841" />
+  <Project Path="Klant/Klant.csproj" />
+  <Project Path="Klokken/Klokken.csproj" Id="745af15e-8278-470b-922b-e3d39361e946" />
+  <Project Path="Overerving (Inheritance) &amp; Polymorfisme/Overerving (Inheritance) &amp; Polymorfisme.csproj" />
+  <Project Path="Producten_Supermarkt/Producten_Supermarkt.csproj" Id="f25d998c-456d-4665-97bb-d76d01ceb308" />
+  <Project Path="VOERTUIGEN/VOERTUIGEN.csproj" Id="ffbe3b96-f7aa-4174-b19c-58f4d38078a2" />
+  <Project Path="VORMEN/VORMEN.csproj" Id="134e5540-af67-47cf-b65d-1ee6a9222879" />
+</Solution>
